@@ -1,0 +1,107 @@
+IIT<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15 अगस्त 2025 - स्वतंत्रता दिवस</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background: #3b1d0d;
+        margin: 0;
+        padding: 0;
+        color: white;
+    }
+    .container {
+        max-width: 450px;
+        margin: auto;
+        padding: 15px;
+        background: #4b2b17;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .poster {
+        border: 5px solid gold;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+    .poster img {
+        width: 100%;
+        display: block;
+    }
+    h1 {
+        color: #ffeb3b;
+        font-size: 28px;
+        margin: 10px 0;
+    }
+    h2 {
+        color: #ffc107;
+        margin: 5px 0;
+    }
+    input {
+        width: 90%;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 8px;
+        border: none;
+        font-size: 16px;
+        text-align: center;
+    }
+    .btn {
+        display: inline-block;
+        background: #25D366;
+        color: white;
+        padding: 12px 20px;
+        margin-top: 15px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .btn:hover {
+        background: #1da851;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="poster">
+        <img src="i-love-my-india-assam.gif" alt="Independence Day">
+    </div>
+    <h1>स्वतंत्रता दिवस की शुभकामनाएं!</h1>
+    <h2>AITricker की ओर से</h2>
+    <p>आपका शुभ नाम:</p>
+    <input type="text" id="username" placeholder="यहाँ अपना नाम लिखें">
+    <br>
+    <a id="shareBtn" class="btn" href="#">📱 WhatsApp पर शेयर करें</a>
+</div>
+
+<script>
+document.getElementById('shareBtn').addEventListener('click', function(event) {
+    event.preventDefault();
+    let name = document.getElementById('username').value.trim();
+    if (name === "") {
+        alert("कृपया अपना नाम लिखें!");
+        return;
+    }
+    let message = `🇮🇳 15 अगस्त 2025 की हार्दिक शुभकामनाएं!\n\n${name} की ओर से आपको स्वतंत्रता दिवस की ढेर सारी शुभकामनाएं!\n\nजय हिंद! 🇮🇳`;
+    let url = "https://wa.me/?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'dc3e67d04f83776c89fe775998ab0846',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/dc3e67d04f83776c89fe775998ab0846/invoke.js"></script>
