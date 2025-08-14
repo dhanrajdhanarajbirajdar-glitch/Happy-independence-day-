@@ -1,0 +1,125 @@
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/dc3e67d04f83776c89fe775998ab0846/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Independence Day</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(180deg, #ff9933, white, #138808);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 20px;
+        border-radius: 20px;
+        text-align: center;
+        width: 90%;
+        max-width: 400px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        0% { box-shadow: 0 0 10px #ff9933, 0 0 20px #ffffff, 0 0 30px #138808; }
+        100% { box-shadow: 0 0 20px #ff6600, 0 0 30px #ffffff, 0 0 40px #0d6f05; }
+    }
+
+    .gif-container {
+        width: 100%;
+        border-radius: 15px;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+
+    .gif-container img {
+        width: 100%;
+        display: block;
+    }
+
+    h1 {
+        font-size: 24px;
+        color: #ff6600;
+        margin: 10px 0;
+    }
+
+    p {
+        font-size: 16px;
+        color: #333;
+    }
+
+    input {
+        padding: 10px;
+        width: 90%;
+        margin: 10px 0;
+        border-radius: 10px;
+        border: 2px solid #138808;
+        font-size: 16px;
+        outline: none;
+        text-align: center;
+    }
+
+    button {
+        background: linear-gradient(90deg, #25d366, #128C7E);
+        color: white;
+        padding: 12px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: transform 0.2s;
+        width: 90%;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="gif-container">
+            <img src="i-love-my-india-assam.gif" alt="Independence Day">
+        </div>
+        <h1>🇮🇳 शुभ स्वतंत्रता दिवस 🇮🇳</h1>
+        <p>अपना नाम दर्ज करें:</p>
+        <input type="text" id="username" placeholder="अपना नाम लिखें">
+        <button id="shareBtn">📱 WhatsApp पर शेयर करें</button>
+    </div>
+
+<script>
+document.getElementById('shareBtn').addEventListener('click', function() {
+    let name = document.getElementById('username').value.trim();
+    if (name === "") {
+        alert("कृपया अपना नाम लिखें!");
+        return;
+    }
+    let siteLink = "https://happy-independence-day-nqx6.vercel.app/";
+    let message = `🇮🇳 15 अगस्त 2025 की हार्दिक शुभकामनाएं!\n\n${name} की ओर से आपको स्वतंत्रता दिवस की ढेर सारी शुभकामनाएं!\n\nजय हिंद! 🇮🇳\n\n🔗 यहाँ देखें: ${siteLink}`;
+    let url = "https://wa.me/?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'dc3e67d04f83776c89fe775998ab0846',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/dc3e67d04f83776c89fe775998ab0846/invoke.js"></script>
